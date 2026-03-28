@@ -1,0 +1,86 @@
+{
+  "config": {
+    "data_path": "C:\\Users\\HP\\Desktop\\developerdata\\python\\arrticle2\\data\\SRU_data.txt",
+    "dataset_name": "sru",
+    "seq_len": 10,
+    "batch_size": 32,
+    "epochs": 5,
+    "lr": 0.001,
+    "weight_decay": 1e-05,
+    "hidden_dim": 32,
+    "num_layers": 1,
+    "num_hyperedges": 16,
+    "dropout": 0.1,
+    "lambda_sparse": 1e-05,
+    "lambda_causal": 0.0,
+    "train_ratio": 0.7,
+    "val_ratio": 0.15,
+    "seed": 42,
+    "early_stopping_patience": 20,
+    "init_temperature": 2.0,
+    "min_temperature": 0.05,
+    "temperature_decay": 0.03,
+    "checkpoint_dir": "checkpoints",
+    "figure_dir": "figures",
+    "result_dir": "results",
+    "model_name": "sru_smoke",
+    "device": "cuda",
+    "num_features": 5,
+    "num_targets": 2,
+    "feature_cols": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5"
+    ],
+    "target_cols": [
+      "y1",
+      "y2"
+    ],
+    "use_dynamic_graph": true,
+    "use_hypergraph": true,
+    "use_spatial": true,
+    "use_causal_prior": true,
+    "causal_blend_alpha": 0.0,
+    "model_type": "transformer",
+    "scale_data": true
+  },
+  "data_info": {
+    "dataset_name": "sru",
+    "file_path": "C:\\Users\\HP\\Desktop\\developerdata\\python\\arrticle2\\data\\SRU_data.txt",
+    "file_type": ".txt",
+    "feature_cols": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5"
+    ],
+    "target_cols": [
+      "y1",
+      "y2"
+    ],
+    "num_features": 5,
+    "num_targets": 2,
+    "raw_train_rows": 7056,
+    "raw_val_rows": 1512,
+    "raw_test_rows": 1513,
+    "train_size": 7046,
+    "val_size": 1502,
+    "test_size": 1503,
+    "scale_data": true
+  },
+  "test_loss": 1.1041883856375168,
+  "test_metrics": {
+    "rmse": 0.05682869427529301,
+    "mae": 0.03707779198884964,
+    "r2": 0.005052298307418823,
+    "rmse_y1": 0.05487962167091485,
+    "mae_y1": 0.03160347044467926,
+    "r2_y1": -0.0025440454483032227,
+    "rmse_y2": 0.058713070255838606,
+    "mae_y2": 0.0425521545112133,
+    "r2_y2": 0.01265043020248413
+  }
+}

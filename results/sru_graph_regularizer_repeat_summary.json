@@ -1,0 +1,253 @@
+{
+  "experiment_name": "sru_graph_regularizer",
+  "dataset_name": "sru",
+  "seeds": [
+    42,
+    52,
+    62
+  ],
+  "runs": [
+    {
+      "seed": 42,
+      "config": {
+        "data_path": "C:\\Users\\HP\\Desktop\\developerdata\\python\\arrticle2\\data\\SRU_data.txt",
+        "dataset_name": "sru",
+        "pipeline_type": "samgcn",
+        "graph_integration_mode": "regularizer",
+        "seq_len": 10,
+        "batch_size": 32,
+        "epochs": 50,
+        "lr": 0.001,
+        "weight_decay": 1e-05,
+        "hidden_dim": 32,
+        "num_layers": 1,
+        "num_hyperedges": 16,
+        "dropout": 0.1,
+        "lambda_sparse": 1e-05,
+        "lambda_causal": 0.0,
+        "lambda_graph_reg": 0.05,
+        "causal_blend_alpha": 0.0,
+        "graph_fusion_init_alpha": 0.1,
+        "train_ratio": 0.7,
+        "val_ratio": 0.15,
+        "seed": 42,
+        "early_stopping_patience": 20,
+        "init_temperature": 2.0,
+        "min_temperature": 0.05,
+        "temperature_decay": 0.03,
+        "checkpoint_dir": "checkpoints",
+        "figure_dir": "figures",
+        "result_dir": "results",
+        "model_name": "sru_graph_regularizer_seed42",
+        "device": "cuda",
+        "num_features": 5,
+        "num_targets": 2,
+        "feature_cols": [
+          "u1",
+          "u2",
+          "u3",
+          "u4",
+          "u5"
+        ],
+        "target_cols": [
+          "y1",
+          "y2"
+        ],
+        "use_dynamic_graph": true,
+        "use_hypergraph": false,
+        "use_spatial": false,
+        "use_causal_prior": false,
+        "use_feature_attention": true,
+        "model_type": "transformer",
+        "scale_data": true
+      },
+      "test_loss": 0.32164910324710483,
+      "test_metrics": {
+        "rmse": 0.03104050551630032,
+        "mae": 0.021806301549077034,
+        "r2": 0.7073147296905518,
+        "rmse_y1": 0.02682699514680388,
+        "mae_y1": 0.01659414917230606,
+        "r2_y1": 0.7604339122772217,
+        "rmse_y2": 0.034746777255436886,
+        "mae_y2": 0.027018455788493156,
+        "r2_y2": 0.6541956663131714
+      },
+      "best_ckpt_path": "checkpoints\\sru_graph_regularizer_seed42.pt"
+    },
+    {
+      "seed": 52,
+      "config": {
+        "data_path": "C:\\Users\\HP\\Desktop\\developerdata\\python\\arrticle2\\data\\SRU_data.txt",
+        "dataset_name": "sru",
+        "pipeline_type": "samgcn",
+        "graph_integration_mode": "regularizer",
+        "seq_len": 10,
+        "batch_size": 32,
+        "epochs": 50,
+        "lr": 0.001,
+        "weight_decay": 1e-05,
+        "hidden_dim": 32,
+        "num_layers": 1,
+        "num_hyperedges": 16,
+        "dropout": 0.1,
+        "lambda_sparse": 1e-05,
+        "lambda_causal": 0.0,
+        "lambda_graph_reg": 0.05,
+        "causal_blend_alpha": 0.0,
+        "graph_fusion_init_alpha": 0.1,
+        "train_ratio": 0.7,
+        "val_ratio": 0.15,
+        "seed": 52,
+        "early_stopping_patience": 20,
+        "init_temperature": 2.0,
+        "min_temperature": 0.05,
+        "temperature_decay": 0.03,
+        "checkpoint_dir": "checkpoints",
+        "figure_dir": "figures",
+        "result_dir": "results",
+        "model_name": "sru_graph_regularizer_seed52",
+        "device": "cuda",
+        "num_features": 5,
+        "num_targets": 2,
+        "feature_cols": [
+          "u1",
+          "u2",
+          "u3",
+          "u4",
+          "u5"
+        ],
+        "target_cols": [
+          "y1",
+          "y2"
+        ],
+        "use_dynamic_graph": true,
+        "use_hypergraph": false,
+        "use_spatial": false,
+        "use_causal_prior": false,
+        "use_feature_attention": true,
+        "model_type": "transformer",
+        "scale_data": true
+      },
+      "test_loss": 0.25205452724340116,
+      "test_metrics": {
+        "rmse": 0.027257043166304083,
+        "mae": 0.019662655889987946,
+        "r2": 0.7722218632698059,
+        "rmse_y1": 0.025398642851270137,
+        "mae_y1": 0.016918376088142395,
+        "r2_y1": 0.785265326499939,
+        "rmse_y2": 0.028996611731079546,
+        "mae_y2": 0.022406915202736855,
+        "r2_y2": 0.7591781616210938
+      },
+      "best_ckpt_path": "checkpoints\\sru_graph_regularizer_seed52.pt"
+    },
+    {
+      "seed": 62,
+      "config": {
+        "data_path": "C:\\Users\\HP\\Desktop\\developerdata\\python\\arrticle2\\data\\SRU_data.txt",
+        "dataset_name": "sru",
+        "pipeline_type": "samgcn",
+        "graph_integration_mode": "regularizer",
+        "seq_len": 10,
+        "batch_size": 32,
+        "epochs": 50,
+        "lr": 0.001,
+        "weight_decay": 1e-05,
+        "hidden_dim": 32,
+        "num_layers": 1,
+        "num_hyperedges": 16,
+        "dropout": 0.1,
+        "lambda_sparse": 1e-05,
+        "lambda_causal": 0.0,
+        "lambda_graph_reg": 0.05,
+        "causal_blend_alpha": 0.0,
+        "graph_fusion_init_alpha": 0.1,
+        "train_ratio": 0.7,
+        "val_ratio": 0.15,
+        "seed": 62,
+        "early_stopping_patience": 20,
+        "init_temperature": 2.0,
+        "min_temperature": 0.05,
+        "temperature_decay": 0.03,
+        "checkpoint_dir": "checkpoints",
+        "figure_dir": "figures",
+        "result_dir": "results",
+        "model_name": "sru_graph_regularizer_seed62",
+        "device": "cuda",
+        "num_features": 5,
+        "num_targets": 2,
+        "feature_cols": [
+          "u1",
+          "u2",
+          "u3",
+          "u4",
+          "u5"
+        ],
+        "target_cols": [
+          "y1",
+          "y2"
+        ],
+        "use_dynamic_graph": true,
+        "use_hypergraph": false,
+        "use_spatial": false,
+        "use_causal_prior": false,
+        "use_feature_attention": true,
+        "model_type": "transformer",
+        "scale_data": true
+      },
+      "test_loss": 0.4904887356022571,
+      "test_metrics": {
+        "rmse": 0.03884832107613724,
+        "mae": 0.027808446437120438,
+        "r2": 0.5486370325088501,
+        "rmse_y1": 0.02867676589266811,
+        "mae_y1": 0.018799707293510437,
+        "r2_y1": 0.7262579202651978,
+        "rmse_y2": 0.04686180564831994,
+        "mae_y2": 0.03681714087724686,
+        "r2_y2": 0.371016263961792
+      },
+      "best_ckpt_path": "checkpoints\\sru_graph_regularizer_seed62.pt"
+    }
+  ],
+  "summary": {
+    "mae": {
+      "mean": 0.023092467958728474,
+      "std": 0.003447621782661687
+    },
+    "mae_y1": {
+      "mean": 0.01743741085131963,
+      "std": 0.0009723406366572302
+    },
+    "mae_y2": {
+      "mean": 0.028747503956158955,
+      "std": 0.006008652465245884
+    },
+    "r2": {
+      "mean": 0.6760578751564026,
+      "std": 0.0939158749560053
+    },
+    "r2_y1": {
+      "mean": 0.7573190530141195,
+      "std": 0.02419015307667763
+    },
+    "r2_y2": {
+      "mean": 0.5947966972986857,
+      "std": 0.16393818517682296
+    },
+    "rmse": {
+      "mean": 0.032381956586247214,
+      "std": 0.004826251072730108
+    },
+    "rmse_y1": {
+      "mean": 0.02696746796358071,
+      "std": 0.0013419692315961114
+    },
+    "rmse_y2": {
+      "mean": 0.03686839821161212,
+      "std": 0.007446128525903567
+    }
+  }
+}

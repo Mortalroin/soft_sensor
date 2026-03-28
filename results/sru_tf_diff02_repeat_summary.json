@@ -1,0 +1,277 @@
+{
+  "experiment_name": "sru_tf_diff02",
+  "dataset_name": "sru",
+  "seeds": [
+    42,
+    52,
+    62
+  ],
+  "runs": [
+    {
+      "seed": 42,
+      "config": {
+        "data_path": "C:\\Users\\HP\\Desktop\\developerdata\\python\\arrticle2\\data\\SRU_data.txt",
+        "dataset_name": "sru",
+        "pipeline_type": "pure_temporal",
+        "graph_integration_mode": "heavy",
+        "graph_source": "learned",
+        "seq_len": 10,
+        "batch_size": 32,
+        "epochs": 50,
+        "lr": 0.001,
+        "weight_decay": 1e-05,
+        "hidden_dim": 32,
+        "num_layers": 1,
+        "num_hyperedges": 16,
+        "dropout": 0.1,
+        "lambda_sparse": 1e-05,
+        "lambda_causal": 0.0,
+        "lambda_graph_reg": 0.0,
+        "lambda_diff": 0.2,
+        "causal_blend_alpha": 0.0,
+        "graph_fusion_init_alpha": 0.1,
+        "train_ratio": 0.7,
+        "val_ratio": 0.15,
+        "seed": 42,
+        "early_stopping_patience": 20,
+        "init_temperature": 2.0,
+        "min_temperature": 0.05,
+        "temperature_decay": 0.03,
+        "checkpoint_dir": "checkpoints",
+        "figure_dir": "figures",
+        "result_dir": "results",
+        "model_name": "sru_tf_diff02_seed42",
+        "device": "cuda",
+        "num_features": 5,
+        "num_targets": 2,
+        "feature_cols": [
+          "u1",
+          "u2",
+          "u3",
+          "u4",
+          "u5"
+        ],
+        "target_cols": [
+          "y1",
+          "y2"
+        ],
+        "use_dynamic_graph": true,
+        "use_hypergraph": true,
+        "use_spatial": true,
+        "use_causal_prior": false,
+        "use_feature_attention": true,
+        "feature_attention_mode": "softmax",
+        "feature_gate_init": 0.1,
+        "lag_kernel_size": 3,
+        "target_head_mode": "shared",
+        "target_loss_weights": null,
+        "temporal_pooling_mode": "attention",
+        "model_type": "transformer",
+        "scale_data": true
+      },
+      "test_loss": 0.288122619799477,
+      "test_metrics": {
+        "rmse": 0.029018633528000066,
+        "mae": 0.01998307555913925,
+        "r2": 0.74045729637146,
+        "rmse_y1": 0.028110446947991828,
+        "mae_y1": 0.017790984362363815,
+        "r2_y1": 0.7369630336761475,
+        "rmse_y2": 0.029899278869258472,
+        "mae_y2": 0.02217518351972103,
+        "r2_y2": 0.7439512014389038
+      },
+      "best_ckpt_path": "checkpoints\\sru_tf_diff02_seed42.pt"
+    },
+    {
+      "seed": 52,
+      "config": {
+        "data_path": "C:\\Users\\HP\\Desktop\\developerdata\\python\\arrticle2\\data\\SRU_data.txt",
+        "dataset_name": "sru",
+        "pipeline_type": "pure_temporal",
+        "graph_integration_mode": "heavy",
+        "graph_source": "learned",
+        "seq_len": 10,
+        "batch_size": 32,
+        "epochs": 50,
+        "lr": 0.001,
+        "weight_decay": 1e-05,
+        "hidden_dim": 32,
+        "num_layers": 1,
+        "num_hyperedges": 16,
+        "dropout": 0.1,
+        "lambda_sparse": 1e-05,
+        "lambda_causal": 0.0,
+        "lambda_graph_reg": 0.0,
+        "lambda_diff": 0.2,
+        "causal_blend_alpha": 0.0,
+        "graph_fusion_init_alpha": 0.1,
+        "train_ratio": 0.7,
+        "val_ratio": 0.15,
+        "seed": 52,
+        "early_stopping_patience": 20,
+        "init_temperature": 2.0,
+        "min_temperature": 0.05,
+        "temperature_decay": 0.03,
+        "checkpoint_dir": "checkpoints",
+        "figure_dir": "figures",
+        "result_dir": "results",
+        "model_name": "sru_tf_diff02_seed52",
+        "device": "cuda",
+        "num_features": 5,
+        "num_targets": 2,
+        "feature_cols": [
+          "u1",
+          "u2",
+          "u3",
+          "u4",
+          "u5"
+        ],
+        "target_cols": [
+          "y1",
+          "y2"
+        ],
+        "use_dynamic_graph": true,
+        "use_hypergraph": true,
+        "use_spatial": true,
+        "use_causal_prior": false,
+        "use_feature_attention": true,
+        "feature_attention_mode": "softmax",
+        "feature_gate_init": 0.1,
+        "lag_kernel_size": 3,
+        "target_head_mode": "shared",
+        "target_loss_weights": null,
+        "temporal_pooling_mode": "attention",
+        "model_type": "transformer",
+        "scale_data": true
+      },
+      "test_loss": 0.24985405422271567,
+      "test_metrics": {
+        "rmse": 0.027114580503879555,
+        "mae": 0.018937546759843826,
+        "r2": 0.7743252515792847,
+        "rmse_y1": 0.025496087303967345,
+        "mae_y1": 0.01664689928293228,
+        "r2_y1": 0.7836143970489502,
+        "rmse_y2": 0.028641760172579214,
+        "mae_y2": 0.021228179335594177,
+        "r2_y2": 0.7650362849235535
+      },
+      "best_ckpt_path": "checkpoints\\sru_tf_diff02_seed52.pt"
+    },
+    {
+      "seed": 62,
+      "config": {
+        "data_path": "C:\\Users\\HP\\Desktop\\developerdata\\python\\arrticle2\\data\\SRU_data.txt",
+        "dataset_name": "sru",
+        "pipeline_type": "pure_temporal",
+        "graph_integration_mode": "heavy",
+        "graph_source": "learned",
+        "seq_len": 10,
+        "batch_size": 32,
+        "epochs": 50,
+        "lr": 0.001,
+        "weight_decay": 1e-05,
+        "hidden_dim": 32,
+        "num_layers": 1,
+        "num_hyperedges": 16,
+        "dropout": 0.1,
+        "lambda_sparse": 1e-05,
+        "lambda_causal": 0.0,
+        "lambda_graph_reg": 0.0,
+        "lambda_diff": 0.2,
+        "causal_blend_alpha": 0.0,
+        "graph_fusion_init_alpha": 0.1,
+        "train_ratio": 0.7,
+        "val_ratio": 0.15,
+        "seed": 62,
+        "early_stopping_patience": 20,
+        "init_temperature": 2.0,
+        "min_temperature": 0.05,
+        "temperature_decay": 0.03,
+        "checkpoint_dir": "checkpoints",
+        "figure_dir": "figures",
+        "result_dir": "results",
+        "model_name": "sru_tf_diff02_seed62",
+        "device": "cuda",
+        "num_features": 5,
+        "num_targets": 2,
+        "feature_cols": [
+          "u1",
+          "u2",
+          "u3",
+          "u4",
+          "u5"
+        ],
+        "target_cols": [
+          "y1",
+          "y2"
+        ],
+        "use_dynamic_graph": true,
+        "use_hypergraph": true,
+        "use_spatial": true,
+        "use_causal_prior": false,
+        "use_feature_attention": true,
+        "feature_attention_mode": "softmax",
+        "feature_gate_init": 0.1,
+        "lag_kernel_size": 3,
+        "target_head_mode": "shared",
+        "target_loss_weights": null,
+        "temporal_pooling_mode": "attention",
+        "model_type": "transformer",
+        "scale_data": true
+      },
+      "test_loss": 0.31283131618290505,
+      "test_metrics": {
+        "rmse": 0.030292927713077376,
+        "mae": 0.021306823939085007,
+        "r2": 0.7177920937538147,
+        "rmse_y1": 0.028879122755768215,
+        "mae_y1": 0.019516313448548317,
+        "r2_y1": 0.7223809957504272,
+        "rmse_y2": 0.03164364018908578,
+        "mae_y2": 0.023097334429621696,
+        "r2_y2": 0.7132032513618469
+      },
+      "best_ckpt_path": "checkpoints\\sru_tf_diff02_seed62.pt"
+    }
+  ],
+  "summary": {
+    "mae": {
+      "mean": 0.02007581541935603,
+      "std": 0.0009694737745371735
+    },
+    "mae_y1": {
+      "mean": 0.017984732364614803,
+      "std": 0.0011794174069547161
+    },
+    "mae_y2": {
+      "mean": 0.02216689909497897,
+      "std": 0.0007631018565269149
+    },
+    "r2": {
+      "mean": 0.7441915472348531,
+      "std": 0.02323012348314057
+    },
+    "r2_y1": {
+      "mean": 0.7476528088251749,
+      "std": 0.026116225201957787
+    },
+    "r2_y2": {
+      "mean": 0.7407302459081014,
+      "std": 0.021282962794229008
+    },
+    "rmse": {
+      "mean": 0.028808713914985667,
+      "std": 0.0013060174650440118
+    },
+    "rmse_y1": {
+      "mean": 0.0274952190025758,
+      "std": 0.0014480127268434726
+    },
+    "rmse_y2": {
+      "mean": 0.030061559743641154,
+      "std": 0.0012308729206050412
+    }
+  }
+}

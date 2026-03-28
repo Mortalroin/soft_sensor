@@ -1,0 +1,367 @@
+{
+  "experiment_name": "sru_graph_granger_residual",
+  "dataset_name": "sru",
+  "seeds": [
+    42,
+    52,
+    62
+  ],
+  "runs": [
+    {
+      "seed": 42,
+      "config": {
+        "data_path": "C:\\Users\\HP\\Desktop\\developerdata\\python\\arrticle2\\data\\SRU_data.txt",
+        "dataset_name": "sru",
+        "pipeline_type": "samgcn",
+        "graph_integration_mode": "residual",
+        "graph_source": "granger",
+        "seq_len": 10,
+        "batch_size": 32,
+        "epochs": 50,
+        "lr": 0.001,
+        "weight_decay": 1e-05,
+        "hidden_dim": 32,
+        "num_layers": 1,
+        "num_hyperedges": 16,
+        "dropout": 0.1,
+        "lambda_sparse": 1e-05,
+        "lambda_causal": 0.0,
+        "lambda_graph_reg": 0.0,
+        "causal_blend_alpha": 0.0,
+        "graph_fusion_init_alpha": 0.1,
+        "train_ratio": 0.7,
+        "val_ratio": 0.15,
+        "seed": 42,
+        "early_stopping_patience": 20,
+        "init_temperature": 2.0,
+        "min_temperature": 0.05,
+        "temperature_decay": 0.03,
+        "checkpoint_dir": "checkpoints",
+        "figure_dir": "figures",
+        "result_dir": "results",
+        "model_name": "sru_graph_granger_residual_seed42",
+        "device": "cuda",
+        "num_features": 5,
+        "num_targets": 2,
+        "feature_cols": [
+          "u1",
+          "u2",
+          "u3",
+          "u4",
+          "u5"
+        ],
+        "target_cols": [
+          "y1",
+          "y2"
+        ],
+        "use_dynamic_graph": true,
+        "use_hypergraph": false,
+        "use_spatial": false,
+        "use_causal_prior": false,
+        "use_feature_attention": true,
+        "model_type": "transformer",
+        "scale_data": true,
+        "fixed_graph_matrix": [
+          [
+            8.3213257312309e-05,
+            0.9192824363708496,
+            0.01022141333669424,
+            0.018002958968281746,
+            0.052409980446100235
+          ],
+          [
+            0.2936035394668579,
+            0.00010130432201549411,
+            0.6296444535255432,
+            0.011806903406977654,
+            0.06484387814998627
+          ],
+          [
+            0.027534225955605507,
+            0.6282523274421692,
+            0.00018874951638281345,
+            0.022619051858782768,
+            0.32140570878982544
+          ],
+          [
+            0.0067830756306648254,
+            0.007002937141805887,
+            0.16452597081661224,
+            0.00011405024997657165,
+            0.8215739727020264
+          ],
+          [
+            0.04290406033396721,
+            0.002270033350214362,
+            0.23494039475917816,
+            0.7197649478912354,
+            0.00012047088239341974
+          ]
+        ]
+      },
+      "test_loss": 0.36391504410099473,
+      "test_metrics": {
+        "rmse": 0.032622969851505396,
+        "mae": 0.022022783756256104,
+        "r2": 0.6720918416976929,
+        "rmse_y1": 0.03152487607956345,
+        "mae_y1": 0.01759369857609272,
+        "r2_y1": 0.6691828966140747,
+        "rmse_y2": 0.033685291467918065,
+        "mae_y2": 0.026451872661709785,
+        "r2_y2": 0.6750010251998901
+      },
+      "best_ckpt_path": "checkpoints\\sru_graph_granger_residual_seed42.pt"
+    },
+    {
+      "seed": 52,
+      "config": {
+        "data_path": "C:\\Users\\HP\\Desktop\\developerdata\\python\\arrticle2\\data\\SRU_data.txt",
+        "dataset_name": "sru",
+        "pipeline_type": "samgcn",
+        "graph_integration_mode": "residual",
+        "graph_source": "granger",
+        "seq_len": 10,
+        "batch_size": 32,
+        "epochs": 50,
+        "lr": 0.001,
+        "weight_decay": 1e-05,
+        "hidden_dim": 32,
+        "num_layers": 1,
+        "num_hyperedges": 16,
+        "dropout": 0.1,
+        "lambda_sparse": 1e-05,
+        "lambda_causal": 0.0,
+        "lambda_graph_reg": 0.0,
+        "causal_blend_alpha": 0.0,
+        "graph_fusion_init_alpha": 0.1,
+        "train_ratio": 0.7,
+        "val_ratio": 0.15,
+        "seed": 52,
+        "early_stopping_patience": 20,
+        "init_temperature": 2.0,
+        "min_temperature": 0.05,
+        "temperature_decay": 0.03,
+        "checkpoint_dir": "checkpoints",
+        "figure_dir": "figures",
+        "result_dir": "results",
+        "model_name": "sru_graph_granger_residual_seed52",
+        "device": "cuda",
+        "num_features": 5,
+        "num_targets": 2,
+        "feature_cols": [
+          "u1",
+          "u2",
+          "u3",
+          "u4",
+          "u5"
+        ],
+        "target_cols": [
+          "y1",
+          "y2"
+        ],
+        "use_dynamic_graph": true,
+        "use_hypergraph": false,
+        "use_spatial": false,
+        "use_causal_prior": false,
+        "use_feature_attention": true,
+        "model_type": "transformer",
+        "scale_data": true,
+        "fixed_graph_matrix": [
+          [
+            8.3213257312309e-05,
+            0.9192824363708496,
+            0.01022141333669424,
+            0.018002958968281746,
+            0.052409980446100235
+          ],
+          [
+            0.2936035394668579,
+            0.00010130432201549411,
+            0.6296444535255432,
+            0.011806903406977654,
+            0.06484387814998627
+          ],
+          [
+            0.027534225955605507,
+            0.6282523274421692,
+            0.00018874951638281345,
+            0.022619051858782768,
+            0.32140570878982544
+          ],
+          [
+            0.0067830756306648254,
+            0.007002937141805887,
+            0.16452597081661224,
+            0.00011405024997657165,
+            0.8215739727020264
+          ],
+          [
+            0.04290406033396721,
+            0.002270033350214362,
+            0.23494039475917816,
+            0.7197649478912354,
+            0.00012047088239341974
+          ]
+        ]
+      },
+      "test_loss": 0.249775101688314,
+      "test_metrics": {
+        "rmse": 0.027206991064544488,
+        "mae": 0.018726084381341934,
+        "r2": 0.7737134695053101,
+        "rmse_y1": 0.02478891842007055,
+        "mae_y1": 0.016110442578792572,
+        "r2_y1": 0.7954514622688293,
+        "rmse_y2": 0.029427040537518916,
+        "mae_y2": 0.021341731771826744,
+        "r2_y2": 0.7519755363464355
+      },
+      "best_ckpt_path": "checkpoints\\sru_graph_granger_residual_seed52.pt"
+    },
+    {
+      "seed": 62,
+      "config": {
+        "data_path": "C:\\Users\\HP\\Desktop\\developerdata\\python\\arrticle2\\data\\SRU_data.txt",
+        "dataset_name": "sru",
+        "pipeline_type": "samgcn",
+        "graph_integration_mode": "residual",
+        "graph_source": "granger",
+        "seq_len": 10,
+        "batch_size": 32,
+        "epochs": 50,
+        "lr": 0.001,
+        "weight_decay": 1e-05,
+        "hidden_dim": 32,
+        "num_layers": 1,
+        "num_hyperedges": 16,
+        "dropout": 0.1,
+        "lambda_sparse": 1e-05,
+        "lambda_causal": 0.0,
+        "lambda_graph_reg": 0.0,
+        "causal_blend_alpha": 0.0,
+        "graph_fusion_init_alpha": 0.1,
+        "train_ratio": 0.7,
+        "val_ratio": 0.15,
+        "seed": 62,
+        "early_stopping_patience": 20,
+        "init_temperature": 2.0,
+        "min_temperature": 0.05,
+        "temperature_decay": 0.03,
+        "checkpoint_dir": "checkpoints",
+        "figure_dir": "figures",
+        "result_dir": "results",
+        "model_name": "sru_graph_granger_residual_seed62",
+        "device": "cuda",
+        "num_features": 5,
+        "num_targets": 2,
+        "feature_cols": [
+          "u1",
+          "u2",
+          "u3",
+          "u4",
+          "u5"
+        ],
+        "target_cols": [
+          "y1",
+          "y2"
+        ],
+        "use_dynamic_graph": true,
+        "use_hypergraph": false,
+        "use_spatial": false,
+        "use_causal_prior": false,
+        "use_feature_attention": true,
+        "model_type": "transformer",
+        "scale_data": true,
+        "fixed_graph_matrix": [
+          [
+            8.3213257312309e-05,
+            0.9192824363708496,
+            0.01022141333669424,
+            0.018002958968281746,
+            0.052409980446100235
+          ],
+          [
+            0.2936035394668579,
+            0.00010130432201549411,
+            0.6296444535255432,
+            0.011806903406977654,
+            0.06484387814998627
+          ],
+          [
+            0.027534225955605507,
+            0.6282523274421692,
+            0.00018874951638281345,
+            0.022619051858782768,
+            0.32140570878982544
+          ],
+          [
+            0.0067830756306648254,
+            0.007002937141805887,
+            0.16452597081661224,
+            0.00011405024997657165,
+            0.8215739727020264
+          ],
+          [
+            0.04290406033396721,
+            0.002270033350214362,
+            0.23494039475917816,
+            0.7197649478912354,
+            0.00012047088239341974
+          ]
+        ]
+      },
+      "test_loss": 0.4690673807834057,
+      "test_metrics": {
+        "rmse": 0.037480071355433464,
+        "mae": 0.0271702092140913,
+        "r2": 0.573325514793396,
+        "rmse_y1": 0.03236138254499859,
+        "mae_y1": 0.020162809640169144,
+        "r2_y1": 0.6513935923576355,
+        "rmse_y2": 0.041979188903285246,
+        "mae_y2": 0.03417761251330376,
+        "r2_y2": 0.4952579736709595
+      },
+      "best_ckpt_path": "checkpoints\\sru_graph_granger_residual_seed62.pt"
+    }
+  ],
+  "summary": {
+    "mae": {
+      "mean": 0.022639692450563114,
+      "std": 0.003474789518862719
+    },
+    "mae_y1": {
+      "mean": 0.017955650265018146,
+      "std": 0.0016740522629972705
+    },
+    "mae_y2": {
+      "mean": 0.027323738982280094,
+      "std": 0.005276366916927071
+    },
+    "r2": {
+      "mean": 0.6730436086654663,
+      "std": 0.08181080814365438
+    },
+    "r2_y1": {
+      "mean": 0.7053426504135132,
+      "std": 0.06412910580469483
+    },
+    "r2_y2": {
+      "mean": 0.6407448450724283,
+      "std": 0.10756731583587731
+    },
+    "rmse": {
+      "mean": 0.03243667742382778,
+      "std": 0.004196035693939411
+    },
+    "rmse_y1": {
+      "mean": 0.029558392348210866,
+      "std": 0.003389773535217
+    },
+    "rmse_y2": {
+      "mean": 0.03503050696957408,
+      "std": 0.005211929310627963
+    }
+  }
+}

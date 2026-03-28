@@ -1,0 +1,60 @@
+{
+  "config": {
+    "data_path": "C:\\Users\\HP\\Desktop\\developerdata\\python\\arrticle2\\data\\SRU_data.txt",
+    "dataset_name": "sru",
+    "seq_len": 15,
+    "batch_size": 64,
+    "epochs": 200,
+    "lr": 0.001,
+    "weight_decay": 1e-05,
+    "hidden_dim": 64,
+    "num_layers": 2,
+    "num_hyperedges": 16,
+    "dropout": 0.1,
+    "lambda_sparse": 1e-05,
+    "lambda_causal": 0.0,
+    "train_ratio": 0.7,
+    "val_ratio": 0.15,
+    "seed": 42,
+    "early_stopping_patience": 20,
+    "init_temperature": 2.0,
+    "min_temperature": 0.05,
+    "temperature_decay": 0.03,
+    "checkpoint_dir": "checkpoints",
+    "figure_dir": "figures",
+    "result_dir": "results",
+    "model_name": "samgcn",
+    "device": "cuda",
+    "num_features": 5,
+    "num_targets": 2,
+    "feature_cols": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5"
+    ],
+    "target_cols": [
+      "y1",
+      "y2"
+    ],
+    "use_dynamic_graph": true,
+    "use_hypergraph": true,
+    "use_spatial": true,
+    "use_causal_prior": true,
+    "causal_blend_alpha": 0.0,
+    "model_type": "lstm"
+  },
+  "test_loss": 1.1041754198571045,
+  "test_metrics": {
+    "rmse": 0.057085799394688205,
+    "mae": 0.03791000694036484,
+    "r2": -0.0019763410091400146,
+    "rmse_y1": 0.05533646294485582,
+    "mae_y1": 0.03302791342139244,
+    "r2_y1": -0.016623854637145996,
+    "rmse_y2": 0.05878314363903931,
+    "mae_y2": 0.042792048305273056,
+    "r2_y2": 0.01267164945602417
+  }
+}
